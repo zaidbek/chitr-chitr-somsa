@@ -1,0 +1,49 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #f9f4ec;
+  font-family: 'Poppins', sans-serif;
+}
+
+.sticker {
+  width: 300px;
+  height: 420px;
+  background: white;
+  border: 3px solid #f1a543;
+  border-radius: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  text-align: center;
+  padding: 20px;
+}
+
+.somsa-photo {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #d66b00;
+  margin: 15px 0;
+}
+
+.price-box {
+  width: 90%;
+  height: 60px;
+  border: 2px dashed #ccc;
+  border-radius: 10px;
+  margin: 10px auto;
+  background: #fffef9;
+}
+
+.phone {
+  font-size: 16px;
+  font-weight: 500;
+  color: #444;
+  margin-top: 20px;
+}
